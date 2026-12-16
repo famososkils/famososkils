@@ -1,3 +1,5 @@
+<p align="center"><strong>Backend-focused Software Engineering student building APIs with Java and Spring Boot.</strong></p>
+
 <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=famososkils&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=58&descSize=18)
