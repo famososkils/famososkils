@@ -1,5 +1,13 @@
 <p align="center"><strong>Backend-focused Software Engineering student building APIs with Java and Spring Boot.</strong></p>
 
+## What I'm Building
+
+- **Backend REST APIs** with Java and Spring Boot, backed by SQL databases
+- **Discord bots and automation** tools in Python and JavaScript
+- **AI tools and LLM experiments** to speed up development workflows
+
+
+
 <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=famososkils&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=58&descSize=18)
